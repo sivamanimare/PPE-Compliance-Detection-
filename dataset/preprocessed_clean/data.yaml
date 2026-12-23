@@ -1,0 +1,13 @@
+# Clean preprocessed dataset (conservative, structurally validated)
+# Generated: 2026-12-21T08:09:53.215Z
+# Source (read-only): D:/Projects/Datesets for PPE/merged_dataset_review/final_dataset
+# Policy: excluded ambiguous empty-label images; kept all images with >=1 valid YOLO box.
+# NOTE: 83 large-area boxes and 92 conflicting duplicate groups remain unresolved (kept as-is) - visual confirmation not performed.
+
+path: D:/Projects/Datesets for PPE/merged_dataset_review/preprocessed_clean
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names: ['with_helmet', 'without_helmet', 'number_plate', 'triple_riding']
