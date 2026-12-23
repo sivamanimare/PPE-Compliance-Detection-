@@ -1,0 +1,283 @@
+{
+  "createdAt": "2026-12-21T08:09:53.215Z",
+  "policy": "Conservative structural clean: excluded images whose label file is empty/whitespace-only (ambiguous: may be true background or missing annotation). Kept all images that have >=1 structurally valid YOLO box. Did NOT delete/modify any original dataset or final_dataset. Did NOT invent annotations. Did NOT auto-resolve 92 conflicting duplicate groups or 83 large-area boxes (kept as-is; flagged in reports).",
+  "src": "D:\\Projects\\Datesets for PPE\\merged_dataset_review\\final_dataset",
+  "dst": "D:\\Projects\\Datesets for PPE\\merged_dataset_review\\preprocessed_clean",
+  "excluded": [
+    {
+      "split": "train",
+      "image": "BikesHelmets103.png",
+      "label": "BikesHelmets103.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "BikesHelmets326.png",
+      "label": "BikesHelmets326.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "BikesHelmets35.png",
+      "label": "BikesHelmets35.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "BikesHelmets441.png",
+      "label": "BikesHelmets441.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "BikesHelmets735.png",
+      "label": "BikesHelmets735.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "BikesHelmets764.png",
+      "label": "BikesHelmets764.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_945.png",
+      "label": "License_945.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_947.png",
+      "label": "License_947.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_949.png",
+      "label": "License_949.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_95.png",
+      "label": "License_95.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_951.png",
+      "label": "License_951.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_953.png",
+      "label": "License_953.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_957.png",
+      "label": "License_957.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_959.png",
+      "label": "License_959.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_961.png",
+      "label": "License_961.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_963.png",
+      "label": "License_963.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_965.png",
+      "label": "License_965.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_969.png",
+      "label": "License_969.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_97.png",
+      "label": "License_97.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_971.png",
+      "label": "License_971.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_973.png",
+      "label": "License_973.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_977.png",
+      "label": "License_977.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_979.png",
+      "label": "License_979.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_981.png",
+      "label": "License_981.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_983.png",
+      "label": "License_983.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_985.png",
+      "label": "License_985.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_987.png",
+      "label": "License_987.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_989.png",
+      "label": "License_989.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_993.png",
+      "label": "License_993.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_995.png",
+      "label": "License_995.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "train",
+      "image": "License_997.png",
+      "label": "License_997.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "BikesHelmets279.png",
+      "label": "BikesHelmets279.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "BikesHelmets459.png",
+      "label": "BikesHelmets459.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "License_943.png",
+      "label": "License_943.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "License_955.png",
+      "label": "License_955.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "License_975.png",
+      "label": "License_975.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "val",
+      "image": "License_991.png",
+      "label": "License_991.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    },
+    {
+      "split": "test",
+      "image": "License_967.png",
+      "label": "License_967.txt",
+      "reason": "empty_label_ambiguous_background_or_missing_annotation"
+    }
+  ],
+  "kept": [],
+  "totals": {
+    "keptImages": 2184,
+    "excludedImages": 38,
+    "boxes": 2919,
+    "classBoxes": {
+      "0": 798,
+      "1": 409,
+      "2": 1249,
+      "3": 463
+    },
+    "perSplit": {
+      "train": {
+        "keptImages": 1747,
+        "excludedImages": 31,
+        "boxes": 2342,
+        "classBoxes": {
+          "0": 663,
+          "1": 325,
+          "2": 989,
+          "3": 365
+        }
+      },
+      "val": {
+        "keptImages": 216,
+        "excludedImages": 6,
+        "boxes": 306,
+        "classBoxes": {
+          "0": 70,
+          "1": 44,
+          "2": 139,
+          "3": 53
+        }
+      },
+      "test": {
+        "keptImages": 221,
+        "excludedImages": 1,
+        "boxes": 271,
+        "classBoxes": {
+          "0": 65,
+          "1": 40,
+          "2": 121,
+          "3": 45
+        }
+      }
+    }
+  }
+}
